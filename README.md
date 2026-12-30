@@ -31,34 +31,10 @@ The installer contains references to Dota 2 hero portraits and ability images. A
 | Internet | Recommended for externally hosted assets |
 | Disk space | Allow sufficient space for installation and application data |
 
-## Installer details
+## Screenshot
+<img width="1367" height="876" alt="Screenshot 2026-12-30 035407" src="https://github.com/user-attachments/assets/0159507d-e295-4316-a1a2-5731756b8743" />
 
-| Property | Value |
-| --- | --- |
-| Installer | `Dota2Guide-Setup-4.1.3.1087.exe` |
-| Version (filename) | 4.1.3.1087 |
-| File size | 75,742,575 bytes |
-| Installer technology | NSIS |
-| SHA-256 | `63190be061592d5762d585e6609b0d54e8ad5c5c3821aa7dbfde1b5b67924972` |
-
-To verify the installer in PowerShell:
-
-```powershell
-Get-FileHash .\Dota2Guide-Setup-4.1.3.1087.exe -Algorithm SHA256
-```
-
-## Project status
-
-This repository distributes a compiled Windows installer. The source code, supported Windows versions, full feature list, and data-update schedule have not been independently verified.
-
-## Issues and feedback
-
-If you encounter a problem, please open a GitHub issue and include:
-
-- Your Windows version.
-- The application version.
-- Steps to reproduce the issue.
-- Screenshots or error messages, if available.
+<img width="1366" height="875" alt="Screenshot 2026-12-30 035431" src="https://github.com/user-attachments/assets/18e0e9ec-8d6a-47fc-b821-085bf6c61d6f" />
 
 ## Disclaimer
 
